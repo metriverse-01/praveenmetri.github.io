@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Praveen Kumar M — UAV Engineer specialising in aeronautical systems, integration, flight testing and validation.">
+<title>Praveen Kumar M | UAV Engineer</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#0d1524;--line:rgba(155,185,225,.16);--text:#edf4ff;--muted:#9aabc4;--blue:#58a6ff;--cyan:#63e0e8;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 82% 5%,rgba(37,105,177,.17),transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.08em;font-size:14px}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:27px;color:var(--muted);font-size:13px}.navlinks a:hover,.link:hover{color:var(--cyan)}.menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 11px;border-radius:8px}
+.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;padding:82px 0 90px}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";width:27px;height:1px;background:var(--cyan)}h1{font-size:clamp(44px,6.3vw,76px);line-height:1.03;letter-spacing:-.055em;margin:22px 0 18px}h1 span{display:block;color:#83baff}.hero p{color:var(--muted);font-size:17px;max-width:590px;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:8px;font-size:13px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#3288e9,#48b9d9);color:#06101e;border:0}.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}.hero-art{height:440px;position:relative;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(145deg,rgba(22,49,81,.85),rgba(8,15,28,.95)),repeating-linear-gradient(0deg,transparent 0 39px,rgba(115,175,232,.07) 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(115,175,232,.07) 40px)}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(99,224,232,.22);border-radius:50%;width:390px;height:390px;left:50%;top:48%;transform:translate(-50%,-50%)}.hero-art:after{width:275px;height:275px}.radar{position:absolute;inset:0;background:conic-gradient(from 20deg at 50% 48%,transparent 0 78%,rgba(99,224,232,.14) 83%,transparent 89%);border-radius:50%;animation:spin 18s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.plane{position:absolute;left:50%;top:47%;width:75%;height:auto;transform:translate(-50%,-50%);filter:drop-shadow(0 16px 22px rgba(0,0,0,.55))}.art-tag{position:absolute;z-index:2;padding:10px 13px;background:rgba(7,15,28,.78);border:1px solid var(--line);border-radius:8px;font-size:10px;letter-spacing:.12em;color:#c7d8ee}.tag1{top:25px;left:24px}.tag2{right:22px;bottom:24px}.coordinates{position:absolute;left:24px;bottom:24px;color:#7890ad;font:10px ui-monospace,monospace;letter-spacing:.08em}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;background:rgba(16,26,43,.65);margin-top:-20px;position:relative}.metric{padding:24px 27px;border-right:1px solid var(--line)}.metric:last-child{border:0}.metric strong{display:block;font-size:30px;letter-spacing:-.04em}.metric span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+section{padding:100px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}.kicker{color:var(--cyan);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;line-height:1.1;margin:10px 0 0}.section-head p{max-width:430px;color:var(--muted);font-size:14px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}.lead{font-size:21px;line-height:1.5;color:#dce9fa;margin:0}.bodycopy{color:var(--muted);font-size:14px}.callout{padding:25px;background:linear-gradient(135deg,rgba(48,117,184,.16),rgba(16,26,43,.72));border:1px solid var(--line);border-radius:13px;margin-top:25px}.callout strong{color:var(--cyan);font-size:12px;letter-spacing:.12em;text-transform:uppercase}.callout p{margin:8px 0 0;color:#c2d0e4;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:24px;background:linear-gradient(145deg,rgba(17,29,48,.95),rgba(11,19,33,.95));border:1px solid var(--line);border-radius:13px;min-height:190px}.num{color:var(--cyan);font:12px ui-monospace,monospace}.card h3{font-size:17px;margin:17px 0 8px}.card p{font-size:13px;color:var(--muted);margin:0}
+.timeline{position:relative;margin-left:8px}.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:10px;width:1px;background:linear-gradient(var(--cyan),rgba(88,166,255,.1))}.role{position:relative;padding:0 0 38px 38px}.role:before{content:"";position:absolute;left:1px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan);box-shadow:0 0 16px rgba(99,224,232,.4)}.role-top{display:flex;justify-content:space-between;gap:20px;align-items:start}.role h3{font-size:20px;margin:0}.company{color:#83baff;font-size:14px;font-weight:650}.date{font:11px ui-monospace,monospace;color:var(--cyan);white-space:nowrap;padding:6px 9px;border:1px solid var(--line);border-radius:6px}.role ul{padding-left:18px;color:var(--muted);font-size:13px;margin:14px 0 0}.role li{padding:3px 0}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{padding:25px;border-radius:13px;border:1px solid var(--line);background:var(--panel2)}.project .label{font-size:10px;color:var(--cyan);letter-spacing:.16em;text-transform:uppercase;font-weight:800}.project h3{font-size:18px;margin:11px 0 8px}.project p{color:var(--muted);font-size:13px;margin:0}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.chip{font-size:10px;color:#c2d8f2;border:1px solid var(--line);padding:5px 8px;border-radius:5px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.skill{padding:19px 21px;border:1px solid var(--line);border-radius:10px;background:rgba(16,26,43,.55)}.skill h3{font-size:13px;margin:0 0 7px;color:#e5f0ff}.skill p{font-size:12px;color:var(--muted);margin:0}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{padding:23px;border:1px solid var(--line);border-radius:12px;background:var(--panel2)}.edu h3{margin:0 0 6px;font-size:16px}.edu p{margin:0;color:var(--muted);font-size:13px}.edu .small{color:var(--cyan);font-size:11px;margin-top:12px}
+.contact{padding:58px;border-radius:18px;border:1px solid rgba(99,224,232,.25);background:radial-gradient(ellipse at 90% 0,rgba(50,132,203,.2),transparent 42%),var(--panel2);display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{font-size:clamp(29px,4vw,42px);line-height:1.1;letter-spacing:-.04em;margin:10px 0}.contact p{color:var(--muted);font-size:14px;margin:0}.contact-links{display:flex;flex-direction:column;gap:12px;min-width:255px;font-size:13px}.contact-links a{color:#cfe3fa}.contact-links a:hover{color:var(--cyan)}footer{padding:28px 0;border-top:1px solid var(--line);color:#74869f;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 70px;gap:35px}.hero-art{height:340px}.metrics{grid-template-columns:repeat(2,1fr)}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid var(--line)}.cards{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr;gap:20px}.section-head{display:block}.section-head p{margin-top:15px}.contact{padding:35px;display:block}.contact-links{margin-top:25px}.navlinks{display:none}.menu{display:block}}
+@media(max-width:540px){.wrap{width:min(var(--max),calc(100% - 30px))}.hero{min-height:auto}.hero-art{height:280px}.cards,.project-grid,.skills,.edu-grid{grid-template-columns:1fr}.metric{padding:18px}.metric strong{font-size:25px}.role-top{display:block}.date{display:inline-block;margin-top:9px}section{padding:72px 0}.footer-inner{display:block}.footer-inner span{display:block;margin-top:7px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#top">PKM<span>.</span> / UAV ENGINEERING</a>
+  <nav class="navlinks" aria-label="Main navigation">
+    <a href="#about">Profile</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Work</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('show')" aria-label="Toggle navigation">Menu</button>
+</header>
+<main id="top">
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Aeronautical · UAV Systems · Flight Test</div>
+      <h1>Praveen Kumar <span>M.</span></h1>
+      <p>UAV Engineer focused on building, integrating and validating unmanned aircraft systems — from airframe and propulsion integration to autopilot configuration, flight testing and performance tuning.</p>
+      <div class="actions">
+        <a class="btn primary" href="#experience">Explore experience&nbsp; ↗</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Abstract aerospace radar illustration">
+      <div class="radar"></div>
+      <div class="art-tag tag1">UAS / SYSTEMS ENGINEERING</div>
+      <svg class="plane" viewBox="0 0 620 360" role="img" aria-label="Stylised fixed-wing aircraft silhouette">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8efff"/><stop offset=".55" stop-color="#6ca9df"/><stop offset="1" stop-color="#2e5d91"/></linearGradient></defs>
+        <path d="M304 24 L322 24 L340 147 L553 226 L558 246 L341 204 L330 318 L385 342 L382 354 L313 339 L244 354 L241 342 L296 318 L285 204 L68 246 L63 226 L276 147 Z" fill="url(#g)" stroke="#b7e7ff" stroke-width="2"/>
+        <path d="M313 30 L313 330 M282 148 L344 148" stroke="#e8f7ff" stroke-opacity=".45" stroke-width="2"/>
+        <path d="M304 55 L322 55 L331 143 L295 143 Z" fill="#274b72" opacity=".7"/>
+        <path d="M104 229 L274 177 M522 229 L352 177" stroke="#d8efff" stroke-opacity=".45" stroke-width="2"/>
+      </svg>
+      <div class="coordinates">SYSTEMS INTEGRATION&nbsp; / &nbsp;TEST &amp; VALIDATION</div>
+      <div class="art-tag tag2">DESIGN · INTEGRATE · VERIFY</div>
+    </div>
+  </section>
+  <div class="metrics">
+    <div class="metric"><strong>4.9+</strong><span>Years of experience</span></div>
+    <div class="metric"><strong>130+</strong><span>UAV pilots trained</span></div>
+    <div class="metric"><strong>9 m</strong><span>Wingspan platforms</span></div>
+    <div class="metric"><strong>BE</strong><span>Aeronautical engineering</span></div>
+  </div>
+</div>
+
+<section id="about">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">01 / Professional profile</div><h2>Engineering aircraft.<br>Proving performance.</h2></div><p>A hands-on engineering profile spanning UAV production, system integration, control configuration, testing and operational delivery.</p></div>
+  <div class="about-grid">
+   <div><p class="lead">I bring practical experience across multirotor and large fixed-wing UAV platforms, combining workshop-level integration with structured ground and flight validation.</p></div>
+   <div><p class="bodycopy">Currently working as a UAV Engineer at RBS in Abu Dhabi, with responsibilities across production, static and dynamic testing, system integration, R&amp;D and propulsion tuning. Previously with Asteria Aerospace in India, contributing to UAV assembly, ArduPilot configuration, test execution, flight-log analysis, maintenance, field projects and DGCA certification support.</p>
+    <div class="callout"><strong>Professional focus</strong><p>Reliable UAV systems through disciplined integration, systematic testing, data-led troubleshooting and continuous performance improvement.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="expertise" style="background:linear-gradient(180deg,transparent,rgba(15,26,43,.5),transparent)">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">02 / Core capabilities</div><h2>Technical expertise</h2></div><p>Practical engineering skills across the UAV development and verification lifecycle.</p></div>
+  <div class="cards">
+   <article class="card"><div class="num">01 — AIR VEHICLES</div><h3>UAV Assembly &amp; Integration</h3><p>Mechanical and electrical assembly, propulsion and payload integration, wiring, soldering and crimping.</p></article>
+   <article class="card"><div class="num">02 — FLIGHT CONTROLS</div><h3>Autopilot &amp; Control Systems</h3><p>ArduPilot, Pixhawk and Cube configuration, sensor calibration, failsafes, geofencing and flight modes.</p></article>
+   <article class="card"><div class="num">03 — PROPULSION</div><h3>Engine &amp; Servo Tuning</h3><p>Two-stroke 2-cylinder and 4-cylinder engine tuning, PWM servo trimming and CAN servo configuration.</p></article>
+   <article class="card"><div class="num">04 — VERIFICATION</div><h3>Testing &amp; Validation</h3><p>Bench, subsystem, static, dynamic, ground and flight testing; test plans, reports and compliance matrices.</p></article>
+   <article class="card"><div class="num">05 — DIAGNOSTICS</div><h3>Flight Data &amp; RCA</h3><p>Flight-log analysis, performance deviation assessment, troubleshooting and root cause analysis.</p></article>
+   <article class="card"><div class="num">06 — OPERATIONS</div><h3>Field Delivery &amp; Training</h3><p>Mapping, inspection, surveillance, DGPS survey, DGCA-aligned pilot training and mentorship.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">03 / Career history</div><h2>Professional experience</h2></div><p>Progressive hands-on experience across UAV engineering, production, integration and operational testing.</p></div>
+  <div class="timeline">
+   <article class="role">
+    <div class="role-top"><div><h3>UAV Engineer</h3><div class="company">RBS · Abu Dhabi, UAE</div></div><span class="date">AUG 2026 — PRESENT</span></div>
+    <ul>
+     <li>Work on large fixed-wing loitering munition platforms with wingspans up to 9 metres.</li>
+     <li>Contribute across production, static and dynamic testing, system integration, testing and R&amp;D.</li>
+     <li>Perform autopilot autotuning to improve UAV stability and performance.</li>
+     <li>Trim PWM servos and configure CAN servos for UAV control systems.</li>
+     <li>Work with 2-cylinder and 4-cylinder two-stroke engines, including propulsion tuning.</li>
+    </ul>
+   </article>
+   <article class="role">
+    <div class="role-top"><div><h3>Engineer I</h3><div class="company">Asteria Aerospace Ltd · India</div></div><span class="date">MAR 2022 — JUL 2026</span></div>
+    <ul>
+     <li>Assembled multirotor UAVs from mechanical and electrical drawings, integrating propulsion, payloads, communications and flight controllers.</li>
+     <li>Configured ArduPilot firmware; calibrated IMU and compass sensors; configured failsafes, geofencing and flight modes.</li>
+     <li>Executed bench, subsystem, system integration, ground and flight tests covering vibration, power, thermal performance, hover, endurance, range and payload.</li>
+     <li>Analysed flight logs, investigated failures, maintained and repaired UAVs, and prepared validation reports and compliance matrices.</li>
+     <li>Authored assembly manuals, integration checklists, SOPs and test procedures; supported DGCA Type Certification.</li>
+     <li>Trained 130+ UAV pilots and supported mapping, agricultural spraying, pipeline, surveillance and industrial inspection projects.</li>
+    </ul>
+   </article>
+   <article class="role">
+    <div class="role-top"><div><h3>Engineering Intern</h3><div class="company">Aerotics Technologies</div></div><span class="date">AUG 2020 — SEP 2020</span></div>
+    <ul><li>Studied aerospace technical publications and gas turbine engines.</li></ul>
+   </article>
+   <article class="role">
+    <div class="role-top"><div><h3>Engineering Intern</h3><div class="company">National Aerospace Laboratories (NAL)</div></div><span class="date">JAN 2020 — FEB 2020</span></div>
+    <ul><li>Gained hands-on exposure to fabrication processes for fibre-reinforced polymer composites.</li></ul>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="projects" style="background:linear-gradient(180deg,transparent,rgba(15,26,43,.48),transparent)">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">04 / Applied work</div><h2>Project experience</h2></div><p>UAV deployment across surveying, agriculture, infrastructure and industrial applications.</p></div>
+  <div class="project-grid">
+   <article class="project"><div class="label">Survey &amp; Geospatial</div><h3>2D / 3D Mapping &amp; DGPS Survey</h3><p>Supported aerial mapping and survey operations, including 3D mapping and pipeline corridor survey applications.</p><div class="chips"><span class="chip">2D / 3D Mapping</span><span class="chip">DGPS</span><span class="chip">Pipeline Corridors</span></div></article>
+   <article class="project"><div class="label">Agriculture</div><h3>Crop Monitoring &amp; Agri Spraying</h3><p>Supported crop health monitoring, agricultural spraying, RGB mapping and thermal mapping missions.</p><div class="chips"><span class="chip">Crop Health</span><span class="chip">RGB</span><span class="chip">Thermal</span></div></article>
+   <article class="project"><div class="label">Infrastructure &amp; Energy</div><h3>Pipeline Corridor Applications</h3><p>UAV field operations for gas and petroleum pipeline corridor mapping and inspection assignments.</p><div class="chips"><span class="chip">GAIL</span><span class="chip">PIL</span><span class="chip">IOCL</span></div></article>
+   <article class="project"><div class="label">Inspection &amp; Security</div><h3>Surveillance &amp; Industrial Inspection</h3><p>Supported day and night video surveillance and industrial inspection activities, including work for industrial facilities.</p><div class="chips"><span class="chip">Video Surveillance</span><span class="chip">Industrial Inspection</span><span class="chip">RIL-NMD</span></div></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">05 / Engineering toolkit</div><h2>Tools &amp; technologies</h2></div><p>Platforms, engineering software and technical methods used across design, integration and verification.</p></div>
+  <div class="skills">
+   <div class="skill"><h3>UAV Platforms &amp; Autopilots</h3><p>Multirotor UAVs · Large fixed-wing UAVs · ArduPilot · Pixhawk · Cube</p></div>
+   <div class="skill"><h3>Control &amp; Propulsion</h3><p>Autotuning · Flight tuning · PWM servos · CAN servos · Two-stroke engines</p></div>
+   <div class="skill"><h3>CAD &amp; Engineering</h3><p>CATIA V5 · SolidWorks · CREO · AutoCAD · HyperMesh · ANSYS</p></div>
+   <div class="skill"><h3>Engineering Methods</h3><p>Static and dynamic testing · Flight-log analysis · RCA · Test procedures · Compliance matrices</p></div>
+   <div class="skill"><h3>Operational Applications</h3><p>Mapping · DGPS survey · Agricultural spraying · Surveillance · Industrial inspection</p></div>
+   <div class="skill"><h3>Digital &amp; Productivity</h3><p>MS Office · Web application development · AI-assisted productivity tools</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker">06 / Education &amp; credentials</div><h2>Academic foundation</h2></div></div>
+  <div class="edu-grid">
+   <div class="edu"><h3>BE — Aeronautical Engineering</h3><p>Shree Devi Institute of Technology, Mangalore<br>Visvesvaraya Technological University</p><div class="small">AUG 2017 — AUG 2021 &nbsp; · &nbsp; CGPA 8.42</div></div>
+   <div class="edu"><h3>DGCA Certified UAV Pilot</h3><p>Small Category</p><div class="small">CERTIFICATION</div></div>
+   <div class="edu"><h3>CAD / CAE Certifications</h3><p>AutoCAD · CATIA V5 · SolidWorks · CREO · HyperMesh · ANSYS</p><div class="small">TECHNICAL CERTIFICATIONS</div></div>
+   <div class="edu"><h3>Languages</h3><p>English · Kannada · Telugu · Hindi</p><div class="small">PROFESSIONAL COMMUNICATION</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <div class="contact">
+   <div><div class="kicker">07 / Contact</div><h2>Let’s build what<br>flies next.</h2><p>Open to connecting with aeronautical and UAV engineering professionals.</p></div>
+   <div class="contact-links">
+    <a href="mailto:praveenmetri07@gmail.com">✉ &nbsp; praveenmetri07@gmail.com</a>
+    <a href="tel:+971569501492">☎ &nbsp; +971 56 950 1492</a>
+    <a href="tel:+919620110817">☎ &nbsp; +91 96201 10817</a>
+    <span style="color:#8da2bd">⌖ &nbsp; Abu Dhabi, United Arab Emirates</span>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Praveen Kumar M · UAV Engineer</span><span>Designed around engineering precision.</span></div></footer>
+<script>
+const nav=document.querySelector('.navlinks');
+document.querySelector('.menu').addEventListener('click',()=>{nav.style.display=nav.style.display==='flex'?'none':'flex';nav.style.flexDirection='column';nav.style.position='absolute';nav.style.right='18px';nav.style.top='65px';nav.style.padding='18px';nav.style.background='#101a2b';nav.style.border='1px solid rgba(155,185,225,.2)';nav.style.borderRadius='10px';nav.style.zIndex='10'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(innerWidth<=800)nav.style.display='none'}));
+</script>
+</body>
+</html>
